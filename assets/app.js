@@ -359,7 +359,7 @@
         <p>자율신경실조증이라는 이름 뒤에는 실제로 치료 가능한 신경과 질환이 숨어 있는 경우가 많습니다. 혼자 참거나 막연히 영양제만 늘리기 전에, 정확히 어느 축부터 흔들렸는지 객관적인 검사로 확인해 보세요.</p>
         <div class="cta-stack">
           ${redFlags.length === 0 ? `<a class="btn primary" href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer">프론티어신경과 상담·예약하기</a>` : ''}
-          <a class="btn naver" href="${MAP_URL}" target="_blank" rel="noopener noreferrer" aria-label="네이버지도에서 프론티어신경과 위치 열기, 강남대로 331 (새 창)">${MAP_PIN_ICON}<span>네이버지도 열기 (강남대로 331)</span></a>
+          <a class="btn naver" href="${MAP_URL}" target="_blank" rel="noopener noreferrer" aria-label="네이버지도에서 프론티어신경과 위치 열기, 강남대로 331 (새 창)">${MAP_PIN_ICON}<span>네이버지도 열기<span class="naver-addr"> (강남대로 331)</span></span></a>
           <button class="btn ghost" id="retestBtn" type="button">테스트 다시 하기</button>
         </div>
       </section>
