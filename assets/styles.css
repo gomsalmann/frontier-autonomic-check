@@ -295,7 +295,7 @@ html, body {
 
 .book-go {
   flex-shrink: 0;
-  color: var(--ink-muted);
+  color: #575B76;
   display: inline-flex;
   align-items: center;
 }
