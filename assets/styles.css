@@ -381,6 +381,22 @@ html, body {
   border: 1px solid var(--line);
 }
 
+/* 네이버지도 열기 — 네이버 그린 */
+.btn.naver {
+  background: #03C75A;
+  color: #FFFFFF;
+  box-shadow: 0 10px 22px rgba(3, 199, 90, 0.26);
+}
+
+.btn.naver:hover { background: #02B351; }
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  margin-top: -1px;
+}
+
 .btn.ghost {
   background: transparent;
   color: var(--ink-sub);

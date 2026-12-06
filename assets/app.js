@@ -1,6 +1,7 @@
 (() => {
   const BOOKING_URL = 'https://frontierneurology.co.kr';
   const MAP_URL = 'https://naver.me/Gow48nRK';
+  const MAP_PIN_ICON = '<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.35-7-11.3a7 7 0 1 1 14 0c0 4.95-7 11.3-7 11.3z"/><circle cx="12" cy="10" r="2.7"/></svg>';
 
   const AXES = {
     command: {
@@ -358,7 +359,7 @@
         <p>자율신경실조증이라는 이름 뒤에는 실제로 치료 가능한 신경과 질환이 숨어 있는 경우가 많습니다. 혼자 참거나 막연히 영양제만 늘리기 전에, 정확히 어느 축부터 흔들렸는지 객관적인 검사로 확인해 보세요.</p>
         <div class="cta-stack">
           ${redFlags.length === 0 ? `<a class="btn primary" href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer">프론티어신경과 상담·예약하기</a>` : ''}
-          <a class="btn secondary" href="${MAP_URL}" target="_blank" rel="noopener noreferrer">오시는 길 보기 (강남대로 331)</a>
+          <a class="btn naver" href="${MAP_URL}" target="_blank" rel="noopener noreferrer" aria-label="네이버지도에서 프론티어신경과 위치 열기, 강남대로 331 (새 창)">${MAP_PIN_ICON}<span>네이버지도 열기 (강남대로 331)</span></a>
           <button class="btn ghost" id="retestBtn" type="button">테스트 다시 하기</button>
         </div>
       </section>
